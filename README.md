@@ -1,6 +1,6 @@
 # Wilmar Putz
 
-IT Support–focused technologist based in Zurich, Switzerland. I build practical web and AI tools for small businesses, and I am moving into IT support and systems work — the point where helping people, troubleshooting and technology meet.
+IT Support–focused technologist based in Zurich, Switzerland. My path here took me from Brazil to Portugal and now to Zurich — three countries, three languages, and a lot of learning how people and systems actually work along the way. I build practical web and AI tools for small businesses, and I am moving into IT support and systems work: the point where helping people, troubleshooting and technology meet.
 
 ## Background
 
@@ -18,6 +18,8 @@ That mix is deliberate: operations and customer-facing work taught me how system
 - Building hands-on skills in **Microsoft 365, Entra ID / Intune, networking basics and Linux**
 - Reactivating **HostyBot**, my WhatsApp virtual concierge for guest accommodations
 
+![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-studying-0078D4?style=flat-square&logo=microsoftazure&logoColor=white) ![Microsoft 365](https://img.shields.io/badge/Microsoft_365-studying-D83B01?style=flat-square&logo=microsoft365&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-studying-FCC624?style=flat-square&logo=linux&logoColor=black)
+
 ## Selected projects
 
 - [**HostyBot**](https://github.com/wilmarputz/HostyBot) — multilingual WhatsApp concierge for guest accommodations (Twilio, Supabase, DeepSeek, Google Places)
@@ -33,6 +35,10 @@ More project write-ups, with screenshots and context, live on my portfolio.
 - Portuguese — native
 - English — C1
 - German — B2, spoken close to C1
+
+## Outside work
+
+Languages are my favourite troubleshooting tool: I use Portuguese, English and German every day, and switching between them is second nature — handy when the person on the other side of a support ticket thinks in a different language than the error message. Off-screen, I am exploring Zurich, gaming, and still building small tools for fun.
 
 ## Links
 
