@@ -1,35 +1,40 @@
-# Hi there! I'm Wilmar Putz 👋
+# Wilmar Putz
 
-I'm a web developer with a passion for creating innovative digital solutions and simplifying processes using cutting-edge technologies. My journey combines a strong foundation in **International Relations** with technical expertise gained through a dedicated bootcamp in programming. Here's what defines me:
+IT Support–focused technologist based in Zurich, Switzerland. I build practical web and AI tools for small businesses, and I am moving into IT support and systems work — the point where helping people, troubleshooting and technology meet.
 
----
+## Background
 
-### **What I Do 🌐**
-- **Web Development**: I specialize in building modern, responsive websites and small apps tailored to businesses.
-- **AI-Enhanced Workflow**: My work integrates AI tools to streamline development and deliver top-tier results efficiently.
-- **Blockchain & Web3 Enthusiast**: I’m deeply interested in Bitcoin and innovations like Ordinals and Runes, with hands-on experience in NFT projects.
+- **Trust & Safety content analysis** for a major tech platform, via Cognizant, Accenture and CONTIO Tech — reviewing content at scale, spotting flaws and reporting them clearly
+- **Sales development** at Finastra (financial software)
+- **Logistics operations** with Swiss Post — sorting, route preparation, fixed-route driving and digital delivery recording
+- **Freelance web development** for local businesses in Portugal (2023–2025): commercial websites, an online ordering system with payments, and a WhatsApp concierge bot for guest accommodations
+- **International Relations** degree and Le Wagon full-stack bootcamp (2023)
 
----
+That mix is deliberate: operations and customer-facing work taught me how systems fail in the real world; building software taught me how they work underneath.
 
-### **Current Projects 🎨**
-- **Floppy**: An app to centralize pet adoptions using AI, Supabase, and a seamless user experience.
-- **$BULLS**: A memecoin project focused on community and transparency.
-- **Coinheads Gallery**: A showcase platform for Ordinal NFTs.
+## Currently
 
----
+- Preparing for **Microsoft AZ-900** (Azure Fundamentals)
+- Building hands-on skills in **Microsoft 365, Entra ID / Intune, networking basics and Linux**
+- Reactivating **HostyBot**, my WhatsApp virtual concierge for guest accommodations
 
-### **What I Bring to the Table 🌈**
-- **Creative Problem-Solving**: From simple websites to Web3 applications, I craft solutions that combine form and function.
-- **Technological Fluency**: Proficient in **Next.js**, **React**, **Tailwind**, and backend integration using **Supabase**.
-- **AI Integration**: Leveraging tools like VZero and Cursor AI to push boundaries in development.
+## Selected projects
 
----
+- [**HostyBot**](https://github.com/wilmarputz/HostyBot) — multilingual WhatsApp concierge for guest accommodations (Twilio, Supabase, DeepSeek, Google Places)
+- [**apllo-orders**](https://github.com/wilmarputz/apllo-orders) — online ordering system with payments for a caramelised-apple brand (Next.js, Supabase, SumUp)
+- [**Neptune Developments**](https://github.com/wilmarputz/neptune) — live commercial website for a building contractor, with project gallery and quote requests
+- [**M3X**](https://github.com/wilmarputz/m3x) — website for a Mexican restaurant in Lisbon
+- [**Royal Dough**](https://github.com/wilmarputz/royalDough) — commercial website for an artisanal donuts business
 
-### **Let’s Connect 🌎**
-Feel free to reach out for collaborations, new ideas, or even a quick tech chat! Here’s how to find me:
-- **Portfolio**: https://portfolioputz.vercel.app/
-- **LinkedIn**: https://www.linkedin.com/in/wilmar-putz/
-- **Twitter**: https://x.com/ptz_btc
+More project write-ups, with screenshots and context, live on my portfolio.
 
-Let’s build something incredible together! 🤗
+## Languages
 
+- Portuguese — native
+- English — C1
+- German — B2, spoken close to C1
+
+## Links
+
+- Portfolio: https://www.wilmarputz.site
+- LinkedIn: https://www.linkedin.com/in/wilmar-putz/
