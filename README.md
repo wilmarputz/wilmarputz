@@ -16,7 +16,6 @@ That mix is deliberate: operations and customer-facing work taught me how system
 
 - Preparing for **Microsoft AZ-900** (Azure Fundamentals)
 - Building hands-on skills in **Microsoft 365, Entra ID / Intune, networking basics and Linux**
-- Reactivating **HostyBot**, my WhatsApp virtual concierge for guest accommodations
 
 ![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-studying-0078D4?style=flat-square&logo=microsoftazure&logoColor=white) ![Microsoft 365](https://img.shields.io/badge/Microsoft_365-studying-D83B01?style=flat-square&logo=microsoft365&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-studying-FCC624?style=flat-square&logo=linux&logoColor=black)
 
